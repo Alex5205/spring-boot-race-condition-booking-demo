@@ -2,7 +2,8 @@
 
 > **Reference architecture & take-home assignment blueprint** demonstrating how to prevent overselling under high concurrency using database-level pessimistic locking (`SELECT ... FOR UPDATE`), schema constraints, and a true multithreaded integration test.
 
-🇬🇧 **[Get the Full Production Source Code & Interview Cheatsheet (EN)](https://boosty.to)**  
+🇬🇧 **Get the Full Production Source Code & Interview Cheatsheet (EN):** [Download via Boosty](https://boosty.to) | [Alternative Checkout via Lava.top](https://lava.top)
+
 🇷🇺 **[Скачать полный исходный код и шпаргалку для собеседования (RU)](https://boosty.to)**
 
 ---
@@ -82,7 +83,8 @@ If you are preparing for a **Java Backend (Junior+ / Middle)** technical intervi
 
 ## 🚀 Download the Complete Archive
 
-* 🌍 **International (USD / EUR / Card)**: [Get Full Kit on Boosty (EN)](https://boosty.to)
+* 🌍 **International (USD / EUR / Card)**: [Get Full Kit on Boosty (EN)](https://boosty.to) or [Buy via Lava.top (Mirror)](https://lava.top)
+
 * 🇷🇺 **Для пользователей из РФ (Карты РФ / СБП)**: [Получить полный комплект на Boosty (RU)](https://boosty.to)
 
 ---
